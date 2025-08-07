@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Dashboard</title>
+</head>
+<body>
+    <div class="main-container">
+        <div class="page-heading">
+          <h1>Dashboard</h1>
+           <a id="add-btn" href="http://localhost:8080/add" >Add new Product</a>
+           <a id="add-btn" href="http://localhost:8080/store" >Go to Store</a>
+        </div>
+        <table>
+          <thead>
+            <td>S.No</td>
+            <td>Image</td>
+            <td>Title</td>
+            <td>Description</td>
+            <td>Quantity</td>
+            <td>Price</td>
+            <td class="control-box">Controls</td>
+          </thead>
+          <tbody>
+            <% let srlNo = 0%>
+            <% function sNo (){return(srlNo=srlNo+1)} %>
+            <% for (product of products){ %>
+              <tr>
+                  <td><%= sNo() %></td>
+                  <td class='imgBox'><img alt="pic" src="http://localhost:8080/<%= product.file %>"></img></td>
+                  <td><%= product.name %></td>
+                  <td><%= product.disc %></td>
+                  <td><%= product.quantity %></td>
+                  <td>$ <%= product.price %></td>
+                  <td class="control-box">
+                      <a class="btn" id="view-btn" href="http://localhost:8080/product/<%= product.id %>">View</a>
+                      <a class="btn" id="edit-btn" href="http://localhost:8080/edit/<%= product.id %>">Edit</a>
+                      <form id="dlt-form" method="post" action="http://localhost:8080/delete/<%= product.id %>?_method=DELETE">
+                        <button>Delete</button>
+                      </form>
+                  </td>
+              </tr>
+              <% } %>
+          </tbody>
+        </table>
+      </div>
+</body>
+</html>

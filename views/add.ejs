@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Add</title>
+</head>
+<body>
+    <div class="main-container single-page">
+        <div class="page-heading">
+          <h1>Add</h1>
+          <a id="go-back" href='/'>Do Back</a>
+        </div>
+        <form method="post", action="http://localhost:8080/add/product">
+          <input name="name" type="text" placeholder="Product name" id="title" ></input>
+          <textarea name="description" cols="30" rows="10" id="disc" placeholder="Description"></textarea>
+          <div>
+            <input
+            name="quantity"
+              type="number"
+              placeholder="Quantity"
+              class="inp-num"
+              id="quantity"
+            ></input>
+            <input
+            name="price"
+              type="number"
+              placeholder="Price in $"
+              class="inp-num"
+              id="price"
+            ></input>
+          </div>
+          <input name="file" type="file"/>
+          <button id="add-btn">Add Product</button>
+        </form>
+      </div>
+</body>
+</html>

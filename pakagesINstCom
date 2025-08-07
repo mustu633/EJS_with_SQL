@@ -1,0 +1,6 @@
+1. npm i @faker-js/faker
+2. npm i mysql2
+3. npm i express
+4. npm i uuid
+5. npm i ejs
+6. npm i method-override

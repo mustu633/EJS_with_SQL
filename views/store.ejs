@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Store</title>
+</head>
+<body>
+    <div class="main-container">
+        <div class="page-heading">
+            <h1>Store</h1>
+             <a id="add-btn" href="/">Dashboard</a>
+             <a id="add-btn" href="/">my cart</a>
+          </div>
+          <div class="store">
+<% for (product of products){ %>
+
+              <div class="main-container single-page single-view pcard">
+                <div class="card">
+                  <h1><%= product.name %></h1>
+            <img src="" alt="pic"></img>
+               <p>Description: <span><%= product.disc %></span></p>
+               <p>
+                 Quantity :<span><%= product.quantity %> </span>|  price : $ <span><%= product.price %></span>
+               </p>
+                </div>
+                <button id="go-back" >Add to cart</button>
+              </div>
+    <% } %>
+
+        </div>
+        </div>
+</body>
+</html>

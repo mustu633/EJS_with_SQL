@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Edit</title>
+</head>
+<body>
+    <div class="main-container single-page">
+        <div class="page-heading">
+          <h1>Edit</h1>
+          <a id="go-back" href='/'>Go Back</a>
+        </div>
+        <form method="post" action="http://localhost:8080/product/<%= product.id %>?_method=PATCH">
+            <input name="newName" type="text" placeholder="Title" id='title' value="<%= product.name %>" ></input>
+            <textarea name="newDisc" id="disc" cols="30" rows="10" ><%= product.disc %></textarea>
+            <div>
+                <input name="newQuantity" type="number" placeholder="Quantity" id='quantity' class="inp-num" value="<%= product.quantity %>" ></input>
+                <input name="newPrice" type="number" placeholder="Price" id='price' class="inp-num" value="<%= product.price %>"></input>
+            </div>
+            <button id="add-btn">Update</button>
+        </form>
+</body>
+</html>

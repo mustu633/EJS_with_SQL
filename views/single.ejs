@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Single view</title>
+</head>
+<body>
+    <div class="main-container single-page single-view">
+        <div class="page-heading">
+          <h1>Single</h1>
+        </div>
+        <div class="card">
+          <h1><%= product.name %></h1>
+          <img alt="pic"></img>
+          <p>Description: <span><%= product.disc %></span></p>
+          <p>
+            Quantity :<span><%= product.quantity %> </span> |  price : $ <span><%= product.price %></span>
+          </p>
+          <a id="go-back" href='/'>Go Back</a>
+        </div>
+      </div>
+</body>
+</html>
